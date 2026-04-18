@@ -3,7 +3,7 @@
 
 const copy = {
   siteTitle: '\u5c0f\u81ea\u9879\u76ee\u6c47\u603b\u9875',
-  eyebrow: 'XIAO E PROJECTS',
+  eyebrow: 'XIAO ZI PROJECTS',
   heroText:
     '\u5e38\u7528\u9879\u76ee\u7edf\u4e00\u653e\u5728\u8fd9\u91cc\uff0c\u5c11\u7ffb\u94fe\u63a5\uff0c\u591a\u505a\u6b63\u4e8b\u3002\u4ec5\u4f9b\u9879\u76ee\u4f5c\u8005\u548c\u670b\u53cb\u8bbf\u95ee\u3002',
   open: '\u6253\u5f00',
@@ -31,22 +31,22 @@ const projects = [
     tag: 'Video',
   },
   {
-    title: '\u7ba1\u7406\u5de5\u5177',
+    title: '\u4fbf\u7b7e\u5899',
     description:
-      '\u9884\u7559\u7ed9\u540e\u53f0\u3001\u4eea\u8868\u76d8\u3001\u6570\u636e\u7ef4\u62a4\u548c\u4e2a\u4eba\u7ba1\u7406\u5165\u53e3\u3002',
-    url: 'https://example.com',
+      '\u8bb0\u5f55\u7075\u611f\u3001\u7559\u4e0b\u613f\u671b\u548c\u65e5\u5e38\u7247\u6bb5\uff0c\u628a\u60f3\u6cd5\u8f7b\u8f7b\u8d34\u5728\u5899\u4e0a\u3002',
+    url: 'https://wish3.xiaoeu.de5.net/',
     image:
       'https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80',
-    tag: 'Admin',
+    tag: 'Notes',
   },
   {
-    title: '\u9884\u7559\u9879\u76ee',
+    title: '\u535a\u5ba2',
     description:
-      '\u65b0\u9879\u76ee\u4e0a\u7ebf\u540e\uff0c\u628a\u5730\u5740\u6362\u6210\u771f\u5b9e\u94fe\u63a5\u5c31\u80fd\u4f7f\u7528\u3002',
-    url: 'https://example.com',
+      '\u6574\u7406\u6587\u7ae0\u3001\u8bb0\u5f55\u6280\u672f\u548c\u751f\u6d3b\u60f3\u6cd5\uff0c\u628a\u957f\u4e00\u70b9\u7684\u6545\u4e8b\u653e\u5728\u8fd9\u91cc\u3002',
+    url: 'https://blog.xiaoeu.de5.net/',
     image:
       'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80',
-    tag: 'Next',
+    tag: 'Blog',
   },
 ]
 

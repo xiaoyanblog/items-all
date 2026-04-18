@@ -252,21 +252,76 @@ export default {
 
     @media (max-width: 640px) {
       .page {
-        width: min(100% - 24px, 1180px);
+        width: min(100% - 20px, 1180px);
         padding-top: 12px;
       }
 
       .hero {
-        min-height: 430px;
-        padding: 24px;
+        min-height: 300px;
+        padding: 22px;
+      }
+
+      h1 {
+        font-size: 40px;
+        line-height: 1.05;
+      }
+
+      .hero p {
+        margin-top: 16px;
+        font-size: 15px;
+        line-height: 1.6;
       }
 
       .grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        margin-top: 14px;
       }
 
       .project-link {
-        grid-template-rows: 190px 1fr;
+        grid-template-rows: 96px 1fr;
+      }
+
+      .project-copy {
+        min-height: 158px;
+        gap: 7px;
+        padding: 12px;
+      }
+
+      .project-copy span {
+        padding: 4px 7px;
+        font-size: 11px;
+      }
+
+      .project-copy h2 {
+        font-size: 17px;
+      }
+
+      .project-copy p {
+        display: -webkit-box;
+        overflow: hidden;
+        font-size: 12px;
+        line-height: 1.5;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 2;
+      }
+
+      .project-copy strong {
+        font-size: 12px;
+      }
+    }
+
+    @media (max-width: 360px) {
+      .grid {
+        gap: 8px;
+      }
+
+      .project-copy {
+        padding: 10px;
+      }
+
+      .project-copy h2 {
+        font-size: 16px;
       }
     }
   </style>

@@ -31,6 +31,15 @@ const projects = [
     tag: 'Video',
   },
   {
+    title: '\u5c0f\u81ea\u90ae\u7bb1',
+    description:
+      '\u67e5\u770b\u90ae\u4ef6\u3001\u6536\u53d1\u6d88\u606f\u548c\u5904\u7406\u65e5\u5e38\u901a\u8baf\uff0c\u5e38\u7528\u90ae\u7bb1\u5165\u53e3\u96c6\u4e2d\u5728\u8fd9\u91cc\u3002',
+    url: 'https://mail.xiaoeu.de5.net',
+    image:
+      'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80',
+    tag: 'Mail',
+  },
+  {
     title: '\u4fbf\u7b7e\u5899',
     description:
       '\u8bb0\u5f55\u7075\u611f\u3001\u7559\u4e0b\u613f\u671b\u548c\u65e5\u5e38\u7247\u6bb5\uff0c\u628a\u60f3\u6cd5\u8f7b\u8f7b\u8d34\u5728\u5899\u4e0a\u3002',
